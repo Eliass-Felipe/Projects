@@ -1,4 +1,8 @@
+#Projeto que emula um simulador para verificação se compensa para o usuário pedir ou não VT 
+
+
 #1 - P1
+
 # Variáveis de armazenamento para o Resumão
 total_pessoas_simuladas = 0
 pessoas_vale_vt = 0
